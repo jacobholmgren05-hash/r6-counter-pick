@@ -267,6 +267,11 @@ r6_counters = {
         "counters": ["IQ", "Grim", "Jackal"],
         "description": "IQ can spot Vigil on her scanner whenever his electronic camouflage cloak is active. Jackal can still scan his footprints on the ground, and Grim can ping his location."
     },
+    "Capitao": {
+        "role": "Area Denial / Support",
+        "counters": ["Jäger", "Wamai", "Aruni"],
+        "description": "His Tactical Crossbow fires asphyxiation (fire) and micro-smoke bolts. Since these bolts are mechanically shot and do not count as standard airborne projectiles, they bypass Wamai's Mag-NETs and Jäger's ADS entirely. However, the physical bolts can still be blocked if shot directly into Aruni's laser gates."
+    },
     "Maestro": {
         "role": "Intel / Laser Denial",
         "counters": ["Sledge", "Ash", "Thatcher", "Brava", "Twitch"],
@@ -278,9 +283,9 @@ r6_counters = {
         "description": "IQ spots the electronic projector base at the bottom of her Prismas instantly, and Twitch can easily shoot them out from a distance."
     },
     "Clash": {
-        "role": "Shield / Crowd Control",
-        "counters": ["Thatcher", "Kali", "Nomad", "Capitão"],
-        "description": "Thatcher disables her CCE shield taser. Kali's rifle forcing her shield to sway aside. Nomad knocks her onto the ground, and Capitão burns her out using asphyxiation bolts."
+        "role": "Shield / Crowd Control", 
+        "counters": ["Thatcher", "Kali", "Nomad", "Capitao"],
+        "description": "Thatcher disables her CCE shield taser. Kali's rifle forcing her shield to sway aside. Nomad knocks her onto the ground, and Capitao burns her out using asphyxiation bolts."
     },
     "Kaid": {
         "role": "Anti-Breach",
@@ -304,8 +309,8 @@ r6_counters = {
     },
     "Wamai": {
         "role": "Projectile Defense",
-        "counters": ["Thatcher", "Fuze", "Capitão"],
-        "description": "Fuze easily overwhelms his Mag-NET deployment capacity. Capitão's crossbow bolts (fire/smoke) do not count as airborne projectiles, so they bypass his magnets completely."
+        "counters": ["Thatcher", "Fuze", "Capitao"],
+        "description": "Fuze easily overwhelms his Mag-NET deployment capacity. Capitao's crossbow bolts (fire/smoke) do not count as airborne projectiles, so they bypass his magnets completely."
     },
     "Oryx": {
         "role": "Roamer / Soft Breach",
